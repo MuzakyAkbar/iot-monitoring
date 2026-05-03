@@ -1,0 +1,15 @@
+# requirements.txt - Python Anomaly Detector Dependencies
+
+# HTTP requests ke Express backend
+requests>=2.31.0
+
+# PostgreSQL driver
+psycopg2-binary>=2.9.9
+
+# Data manipulation & ML
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+
+# Environment variables
+python-dotenv>=1.0.0
