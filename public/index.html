@@ -675,6 +675,14 @@
             Scan QR Code menggunakan aplikasi WhatsApp di HP Anda.<br>
             Buka WhatsApp > Perangkat Tertaut > Tautkan Perangkat.
           </div>
+          <div style="margin-top:1rem;border-top:1px solid var(--border);padding-top:1rem">
+            <button class="btn btn-sm" style="background:rgba(239,68,68,.15);color:var(--danger);border:1px solid rgba(239,68,68,.3);width:100%" onclick="logoutWhatsApp()">
+              🔴 Logout &amp; Reset Session
+            </button>
+            <div style="font-size:.7rem;color:var(--muted);margin-top:.4rem;text-align:center">
+              Hapus sesi aktif dan tampilkan QR baru
+            </div>
+          </div>
         </div>
       </div>
 
@@ -994,12 +1002,48 @@ socket.on('wa:status', (data) => {
     document.querySelector('#qrPlaceholder span') &&
       (document.querySelector('#qrPlaceholder span').textContent = 'Bot WhatsApp Aktif');
     showToast('WhatsApp Bot berhasil terhubung.', 'ok');
+  } else if (data.status === 'qr_pending') {
+    el.textContent  = 'Memuat QR Code...';
+    el.className    = 'wa-status-text status-scanning';
+    badge.className = 'badge badge-warn';
+    botBadge.textContent = 'Menunggu QR';
+    botBadge.className   = 'badge badge-warn';
+    document.getElementById('qrImage').style.display       = 'none';
+    document.getElementById('qrPlaceholder').style.display = 'flex';
+    const sp = document.querySelector('#qrPlaceholder span');
+    if (sp) sp.textContent = 'Memuat QR...';
   } else if (data.status === 'disconnected' || data.status === 'auth_failure') {
     el.textContent  = `Terputus (${data.status})`;
     el.className    = 'wa-status-text status-offline';
     badge.className = 'badge badge-error';
+    botBadge.textContent = 'Offline';
+    botBadge.className   = 'badge badge-error';
   }
 });
+
+// ─── WhatsApp Logout ──────────────────────────────────────────────────────────
+async function logoutWhatsApp() {
+  if (!confirm('Yakin ingin logout WhatsApp dan menghapus sesi? Bot akan meminta scan QR ulang.')) return;
+  try {
+    const res = await apiFetch('/api/internal/wa-logout', { method: 'POST' });
+    if (res && res.success) {
+      showToast('Session dihapus. QR baru akan muncul dalam beberapa detik...', 'warn');
+      // UI langsung ke state "menunggu QR"
+      document.getElementById('waStatusText').textContent = 'Memuat QR Code...';
+      document.getElementById('waStatusText').className   = 'wa-status-text status-scanning';
+      document.getElementById('qrImage').style.display    = 'none';
+      document.getElementById('qrPlaceholder').style.display = 'flex';
+      const sp = document.querySelector('#qrPlaceholder span');
+      if (sp) sp.textContent = 'Memuat QR...';
+      const botBadge = document.getElementById('waBotStatus');
+      if (botBadge) { botBadge.textContent = 'Menunggu QR'; botBadge.className = 'badge badge-warn'; }
+    } else {
+      showToast('Gagal logout WhatsApp: ' + (res?.error || 'Unknown error'), 'error');
+    }
+  } catch (e) {
+    showToast('Error saat logout: ' + e.message, 'error');
+  }
+}
 
 // ─── Activity Feed ────────────────────────────────────────────────────────────
 const activities = [];
@@ -1022,9 +1066,9 @@ function addFeedItem(text, cls = 'ok') {
 }
 
 // ─── API Wrapper ──────────────────────────────────────────────────────────────
-async function apiFetch(url) {
+async function apiFetch(url, options = {}) {
   try {
-    const r = await authFetch(url);
+    const r = await authFetch(url, options);
     if (!r) return null;
     return await r.json();
   } catch (e) {
@@ -1074,7 +1118,7 @@ async function loadAnomali() {
       <td>${r.tegangan ? parseFloat(r.tegangan).toFixed(1) : '-'}</td>
       <td>${r.arus ? parseFloat(r.arus).toFixed(3) : '-'}</td>
       <td>${r.daya ? parseFloat(r.daya).toFixed(1) : '-'}</td>
-      <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${r.keterangan || '-'}</td>
+      <td style="max-width:260px;white-space:normal;word-break:break-word;line-height:1.4">${r.keterangan || '-'}</td>
       <td><span class="badge ${r.notif_sent ? 'badge-ok' : 'badge-warn'}">${r.notif_sent ? 'Terkirim' : 'Pending'}</span></td>
       <td style="color:var(--muted)">${new Date(r.detected_at).toLocaleString('id-ID')}</td>
     </tr>
@@ -1083,8 +1127,8 @@ async function loadAnomali() {
 
 async function loadAnomaliStats() {
   const res = await apiFetch('/api/anomali/stats');
-  if (!res || !res.data) return;
-  const d = res.data;
+  if (!res || !res.summary) return;
+  const d = res.summary;
   document.getElementById('statTotal').textContent   = d.total || 0;
   document.getElementById('stat24h').textContent     = d.last_24h || 0;
   document.getElementById('stat7d').textContent      = d.last_7d || 0;

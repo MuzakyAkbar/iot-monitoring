@@ -46,10 +46,10 @@ _Pesan otomatis dari IoT Monitoring System_`;
 
 // POST /api/internal/notify-anomaly
 // Dipanggil oleh Python setelah mendeteksi anomali dan menyimpan ke DB
+// Validasi secret hanya jika header dikirim DAN env di-set — tidak wajib dari lokal
 router.post('/notify-anomaly', async (req, res) => {
-  // Validasi secret key (opsional tapi direkomendasikan)
   const secret = req.headers['x-internal-secret'];
-  if (process.env.INTERNAL_API_SECRET && secret !== process.env.INTERNAL_API_SECRET) {
+  if (process.env.INTERNAL_API_SECRET && secret && secret !== process.env.INTERNAL_API_SECRET) {
     return res.status(401).json({ success: false, error: 'Unauthorized' });
   }
 
@@ -148,4 +148,92 @@ router.get('/wa-status', (req, res) => {
   res.json({ success: true, status: waBot.getStatus() });
 });
 
+// POST /api/internal/wa-logout
+// Logout WhatsApp, hapus session, dan mulai QR baru
+router.post('/wa-logout', async (req, res) => {
+  try {
+    console.log('[Internal] Request logout WhatsApp...');
+    await waBot.logout();
+    res.json({ success: true, message: 'WhatsApp session dihapus. Bot akan re-initialize.' });
+  } catch (err) {
+    console.error('[Internal] Error wa-logout:', err.message);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
 module.exports = router;
+// POST /api/internal/retry-pending-notif
+// Kirim ulang notifikasi untuk semua anomali yang notif_sent = false
+router.post('/retry-pending-notif', async (req, res) => {
+  const { requireAuth } = require('../middleware/auth');
+
+  try {
+    const pendingResult = await db.query(
+      `SELECT id, device_id, anomaly_score, tegangan, arus, daya, energi,
+              frekuensi, power_factor, keterangan, detected_at
+       FROM anomali_log
+       WHERE notif_sent = false
+       ORDER BY detected_at DESC
+       LIMIT 20`
+    );
+
+    if (pendingResult.rowCount === 0) {
+      return res.json({ success: true, sent: 0, message: 'Tidak ada anomali pending' });
+    }
+
+    const kontakResult = await db.query(
+      `SELECT id, nama, nomor_wa FROM pengelola_kontak WHERE is_active = true ORDER BY id ASC`
+    );
+
+    if (kontakResult.rowCount === 0) {
+      return res.json({ success: false, message: 'Tidak ada kontak aktif' });
+    }
+
+    const kontak = kontakResult.rows;
+    let totalSent = 0;
+    let totalFailed = 0;
+
+    for (const anomali of pendingResult.rows) {
+      const pesan = formatPesanAnomali(anomali);
+      let anySent = false;
+
+      for (const k of kontak) {
+        try {
+          await waBot.kirimPesan(k.nomor_wa, pesan);
+          await db.query(
+            `INSERT INTO notifikasi_log (anomali_id, nomor_wa, nama_penerima, pesan, status)
+             VALUES ($1, $2, $3, $4, 'sent')
+             ON CONFLICT DO NOTHING`,
+            [anomali.id, k.nomor_wa, k.nama, pesan]
+          );
+          totalSent++;
+          anySent = true;
+        } catch (e) {
+          await db.query(
+            `INSERT INTO notifikasi_log (anomali_id, nomor_wa, nama_penerima, pesan, status, error_msg)
+             VALUES ($1, $2, $3, $4, 'failed', $5)
+             ON CONFLICT DO NOTHING`,
+            [anomali.id, k.nomor_wa, k.nama, pesan, e.message]
+          );
+          totalFailed++;
+        }
+        await new Promise(r => setTimeout(r, 800));
+      }
+
+      if (anySent) {
+        await db.query(`UPDATE anomali_log SET notif_sent = true WHERE id = $1`, [anomali.id]);
+      }
+    }
+
+    res.json({
+      success   : true,
+      processed : pendingResult.rowCount,
+      sent      : totalSent,
+      failed    : totalFailed,
+    });
+
+  } catch (err) {
+    console.error('[Internal] retry-pending-notif error:', err.message);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});

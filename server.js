@@ -42,12 +42,15 @@ app.get('/login', (req, res) => {
 // --- API Auth (publik) ---
 app.use('/api/auth', require('./src/routes/auth'));
 
+// --- API Internal (publik - dipanggil dari Python, tidak butuh JWT) ---
+// HARUS didaftarkan SEBELUM middleware JWT lainnya
+app.use('/api/internal', require('./src/routes/internal'));
+
 // --- API (dilindungi JWT via Authorization header) ---
 app.use('/api', require('./src/routes/sensor'));
 app.use('/api', require('./src/routes/kontak'));
 app.use('/api', require('./src/routes/anomali'));
 app.use('/api', require('./src/routes/notifikasi'));
-app.use('/api/internal', require('./src/routes/internal'));
 
 // --- Health Check (publik) ---
 app.get('/health', (req, res) => {
@@ -75,9 +78,26 @@ app.get('/', requireAuthPage, (req, res) => {
 app.get('*', (req, res) => res.redirect('/login'));
 
 // --- Socket.IO ---
-io.on('connection', (socket) => {
+io.on('connection', async (socket) => {
     console.log(`[Socket.IO] Client terhubung: ${socket.id}`);
-    socket.emit('wa:status', { status: waBot.getStatus() });
+
+    const waStatus = waBot.getStatus();
+    socket.emit('wa:status', { status: waStatus });
+
+    // Jika WA sedang menunggu scan QR, langsung kirim QR ke client yang baru connect
+    if (waStatus === 'qr') {
+        const qr = waBot.getQR();
+        if (qr) {
+            try {
+                const qrcode   = require('qrcode');
+                const qrBase64 = await qrcode.toDataURL(qr);
+                socket.emit('wa:qr', { qr: qrBase64 });
+            } catch (e) {
+                console.error('[Socket.IO] Gagal kirim QR ke client baru:', e.message);
+            }
+        }
+    }
+
     socket.on('disconnect', () => {
         console.log(`[Socket.IO] Client disconnect: ${socket.id}`);
     });

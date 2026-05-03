@@ -4,14 +4,20 @@
  */
 
 const { Client, LocalAuth } = require('whatsapp-web.js');
-const qrcode  = require('qrcode');
+const qrcode     = require('qrcode');
 const qrTerminal = require('qrcode-terminal');
+const fs         = require('fs');
 
-let client  = null;
-let status  = 'initializing';  // initializing | qr | ready | disconnected
-let qrData  = null;            // base64 QR untuk dikirim ke browser
+let client        = null;
+let status        = 'initializing';  // initializing | qr | ready | disconnected
+let qrData        = null;
+let isDestroying  = false;           // flag: sedang dalam proses logout/destroy
 
 async function init() {
+  isDestroying = false;
+  status       = 'initializing';
+  qrData       = null;
+
   client = new Client({
     authStrategy: new LocalAuth({
       dataPath: process.env.WA_SESSION_PATH || './wa_session',
@@ -27,6 +33,7 @@ async function init() {
   });
 
   client.on('qr', async (qr) => {
+    if (isDestroying) return;
     status = 'qr';
     qrData = qr;
 
@@ -46,6 +53,7 @@ async function init() {
   });
 
   client.on('ready', () => {
+    if (isDestroying) return;
     status = 'ready';
     qrData = null;
     console.log(`\n[WhatsApp] ✓ Bot siap! Nama: ${process.env.WA_BOT_NAME || 'IoT Bot'}`);
@@ -56,6 +64,7 @@ async function init() {
   });
 
   client.on('authenticated', () => {
+    if (isDestroying) return;
     console.log('[WhatsApp] Autentikasi berhasil ✓');
     if (global.io) {
       global.io.emit('wa:status', { status: 'authenticated' });
@@ -63,6 +72,7 @@ async function init() {
   });
 
   client.on('auth_failure', (msg) => {
+    if (isDestroying) return;
     status = 'disconnected';
     console.error('[WhatsApp] Autentikasi gagal:', msg);
     if (global.io) {
@@ -73,11 +83,20 @@ async function init() {
   client.on('disconnected', (reason) => {
     status = 'disconnected';
     console.warn('[WhatsApp] Terputus:', reason);
+
     if (global.io) {
       global.io.emit('wa:status', { status: 'disconnected', reason });
     }
-    // Auto reconnect setelah 10 detik
+
+    // Jangan auto-reconnect jika sedang logout
+    if (isDestroying) {
+      console.log('[WA] Disconnected karena logout — skip auto-reconnect');
+      return;
+    }
+
+    // Auto reconnect setelah 10 detik (hanya jika bukan logout)
     setTimeout(() => {
+      if (isDestroying) return;
       console.log('[WhatsApp] Mencoba reconnect...');
       client.initialize();
     }, 10000);
@@ -105,6 +124,51 @@ async function kirimPesan(nomor, pesan) {
   return msg;
 }
 
+/**
+ * Logout WhatsApp, hapus session, lalu re-initialize dengan QR baru
+ */
+async function logout() {
+  console.log('[WA] Memulai proses logout...');
+  isDestroying = true;
+  status       = 'initializing';
+  qrData       = null;
+
+  // Destroy client yang ada
+  try {
+    if (client) {
+      await client.destroy();
+      client = null;
+      console.log('[WA] Client destroyed');
+    }
+  } catch (e) {
+    console.warn('[WA] Error saat destroy (aman diabaikan):', e.message);
+    client = null;
+  }
+
+  // Hapus folder session
+  const sessionPath = process.env.WA_SESSION_PATH || './wa_session';
+  if (fs.existsSync(sessionPath)) {
+    fs.rmSync(sessionPath, { recursive: true, force: true });
+    console.log('[WA] Session folder dihapus:', sessionPath);
+  }
+
+  // Emit ke browser: minta QR baru
+  if (global.io) {
+    global.io.emit('wa:status', { status: 'qr_pending' });
+  }
+
+  // Re-init setelah jeda agar puppeteer lama benar-benar mati
+  setTimeout(() => {
+    console.log('[WA] Re-initializing untuk QR baru...');
+    init().catch(e => {
+      console.error('[WA] Re-init error:', e.message);
+      if (global.io) {
+        global.io.emit('wa:status', { status: 'disconnected', reason: e.message });
+      }
+    });
+  }, 3000);
+}
+
 function getStatus() {
   return status;
 }
@@ -113,4 +177,4 @@ function getQR() {
   return qrData;
 }
 
-module.exports = { init, kirimPesan, getStatus, getQR };
+module.exports = { init, kirimPesan, getStatus, getQR, logout };

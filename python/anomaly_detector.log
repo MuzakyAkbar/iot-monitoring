@@ -323,3 +323,396 @@
 2026-05-04 02:05:48 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
 2026-05-04 02:05:48 [INFO] [Main] Tidur 60 detik...
 
+2026-05-04 02:06:48 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:06:48 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:06:48 [INFO] [Detector] 67 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:06:48 [INFO] [Model] Training selesai dengan 67 sampel (contamination=0.05)
+2026-05-04 02:06:48 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:06:48 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:06:49 [INFO] [Detector] 65 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:06:49 [INFO] [Model] Training selesai dengan 65 sampel (contamination=0.05)
+2026-05-04 02:06:49 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:06:49 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:06:49 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:07:49 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:07:49 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:07:50 [INFO] [Detector] 68 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:07:50 [INFO] [Model] Training selesai dengan 68 sampel (contamination=0.05)
+2026-05-04 02:07:50 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:07:50 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:07:50 [INFO] [Detector] 66 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:07:51 [INFO] [Model] Training selesai dengan 66 sampel (contamination=0.05)
+2026-05-04 02:07:51 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:07:51 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:07:51 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:08:51 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:08:51 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:08:52 [INFO] [Detector] 69 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:08:52 [INFO] [Model] Training selesai dengan 69 sampel (contamination=0.05)
+2026-05-04 02:08:52 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:08:52 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:08:53 [INFO] [Detector] 67 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:08:53 [INFO] [Model] Training selesai dengan 67 sampel (contamination=0.05)
+2026-05-04 02:08:53 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:08:53 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:09:54 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:09:54 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:09:54 [INFO] [Detector] 70 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:09:54 [INFO] [Model] Training selesai dengan 70 sampel (contamination=0.05)
+2026-05-04 02:09:54 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:09:54 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:09:54 [INFO] [Detector] 68 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:09:55 [INFO] [Model] Training selesai dengan 68 sampel (contamination=0.05)
+2026-05-04 02:09:55 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:09:55 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:10:55 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:10:55 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:10:55 [INFO] [Detector] 71 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:10:56 [INFO] [Model] Training selesai dengan 71 sampel (contamination=0.05)
+2026-05-04 02:10:56 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:10:56 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:10:56 [INFO] [Detector] 69 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:10:56 [INFO] [Model] Training selesai dengan 69 sampel (contamination=0.05)
+2026-05-04 02:10:56 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:10:56 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:11:57 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:11:57 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:11:57 [INFO] [Detector] 72 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:11:58 [INFO] [Model] Training selesai dengan 72 sampel (contamination=0.05)
+2026-05-04 02:11:58 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:11:58 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:11:58 [INFO] [Detector] 70 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:11:59 [INFO] [Model] Training selesai dengan 70 sampel (contamination=0.05)
+2026-05-04 02:11:59 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:11:59 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:11:59 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:12:59 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:12:59 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:13:00 [INFO] [Detector] 73 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:13:01 [INFO] [Model] Training selesai dengan 73 sampel (contamination=0.05)
+2026-05-04 02:13:02 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:13:02 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:13:02 [INFO] [Detector] 71 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:13:04 [INFO] [Model] Training selesai dengan 71 sampel (contamination=0.05)
+2026-05-04 02:13:04 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:13:04 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:13:04 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:14:05 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:14:05 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:14:05 [INFO] [Detector] 74 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:14:05 [INFO] [Model] Training selesai dengan 74 sampel (contamination=0.05)
+2026-05-04 02:14:06 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:14:06 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:14:06 [INFO] [Detector] 72 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:14:07 [INFO] [Model] Training selesai dengan 72 sampel (contamination=0.05)
+2026-05-04 02:14:07 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:14:08 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:14:08 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:15:08 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:15:08 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:15:08 [INFO] [Detector] 75 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:15:09 [INFO] [Model] Training selesai dengan 75 sampel (contamination=0.05)
+2026-05-04 02:15:09 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:15:09 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:15:09 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:15:09 [INFO] [Detector] 73 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:15:10 [INFO] [Model] Training selesai dengan 73 sampel (contamination=0.05)
+2026-05-04 02:15:10 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:15:11 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:15:11 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:16:11 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:16:11 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:16:11 [INFO] [Detector] 76 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:16:14 [INFO] [Model] Training selesai dengan 76 sampel (contamination=0.05)
+2026-05-04 02:16:15 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:16:15 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:16:15 [INFO] [Detector] 74 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:16:17 [INFO] [Model] Training selesai dengan 74 sampel (contamination=0.05)
+2026-05-04 02:16:17 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:16:22 [ERROR] [Notify] Tidak bisa connect ke Express server (apakah server.js berjalan?)
+2026-05-04 02:16:22 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:17:22 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:17:22 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:17:22 [INFO] [Detector] 77 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:17:23 [INFO] [Model] Training selesai dengan 77 sampel (contamination=0.05)
+2026-05-04 02:17:24 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:17:24 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:17:24 [INFO] [Detector] 75 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:17:25 [INFO] [Model] Training selesai dengan 75 sampel (contamination=0.05)
+2026-05-04 02:17:25 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:17:25 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:17:25 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:18:25 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:18:25 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:18:25 [INFO] [Detector] 78 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:18:26 [INFO] [Model] Training selesai dengan 78 sampel (contamination=0.05)
+2026-05-04 02:18:26 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:18:26 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:18:26 [INFO] [Detector] 76 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:18:27 [INFO] [Model] Training selesai dengan 76 sampel (contamination=0.05)
+2026-05-04 02:18:27 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:18:27 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:19:28 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:19:28 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:19:28 [INFO] [Detector] 79 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:19:30 [INFO] [Model] Training selesai dengan 79 sampel (contamination=0.05)
+2026-05-04 02:19:31 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:19:31 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:19:31 [INFO] [Detector] 77 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:19:33 [INFO] [Model] Training selesai dengan 77 sampel (contamination=0.05)
+2026-05-04 02:19:33 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:19:33 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:20:33 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:20:33 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:20:33 [INFO] [Detector] 80 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:20:34 [INFO] [Model] Training selesai dengan 80 sampel (contamination=0.05)
+2026-05-04 02:20:34 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:20:34 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:20:34 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:20:34 [INFO] [Detector] 78 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:20:35 [INFO] [Model] Training selesai dengan 78 sampel (contamination=0.05)
+2026-05-04 02:20:35 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:20:35 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:21:35 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:21:35 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:21:35 [INFO] [Detector] 81 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:21:36 [INFO] [Model] Training selesai dengan 81 sampel (contamination=0.05)
+2026-05-04 02:21:36 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:21:36 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:21:36 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:21:36 [INFO] [Detector] 79 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:21:37 [INFO] [Model] Training selesai dengan 79 sampel (contamination=0.05)
+2026-05-04 02:21:37 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:21:37 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:22:37 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:22:37 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:22:37 [INFO] [Detector] 82 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:22:38 [INFO] [Model] Training selesai dengan 82 sampel (contamination=0.05)
+2026-05-04 02:22:38 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:22:42 [ERROR] [Notify] Tidak bisa connect ke Express server (apakah server.js berjalan?)
+2026-05-04 02:22:42 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:22:43 [INFO] [Detector] 80 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:22:44 [INFO] [Model] Training selesai dengan 80 sampel (contamination=0.05)
+2026-05-04 02:22:44 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:22:44 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:23:44 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:23:44 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:23:44 [INFO] [Detector] 83 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:23:44 [INFO] [Model] Training selesai dengan 83 sampel (contamination=0.05)
+2026-05-04 02:23:44 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:23:45 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:23:45 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:23:45 [INFO] [Detector] 82 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:23:45 [INFO] [Model] Training selesai dengan 82 sampel (contamination=0.05)
+2026-05-04 02:23:45 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:23:45 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:24:45 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:24:45 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:24:45 [INFO] [Detector] 84 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:24:46 [INFO] [Model] Training selesai dengan 84 sampel (contamination=0.05)
+2026-05-04 02:24:46 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:24:46 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:24:46 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:24:46 [INFO] [Detector] 84 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:24:47 [INFO] [Model] Training selesai dengan 84 sampel (contamination=0.05)
+2026-05-04 02:24:47 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:24:47 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:25:47 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:25:47 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:25:47 [INFO] [Detector] 85 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:25:48 [INFO] [Model] Training selesai dengan 85 sampel (contamination=0.05)
+2026-05-04 02:25:48 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:25:48 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:25:48 [INFO] [Detector] 86 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:25:49 [INFO] [Model] Training selesai dengan 86 sampel (contamination=0.05)
+2026-05-04 02:25:49 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:25:49 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:26:49 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:26:49 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:26:49 [INFO] [Detector] 87 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:26:50 [INFO] [Model] Training selesai dengan 87 sampel (contamination=0.05)
+2026-05-04 02:26:50 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:26:50 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:26:50 [INFO] [Detector] 87 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:26:52 [INFO] [Model] Training selesai dengan 87 sampel (contamination=0.05)
+2026-05-04 02:26:52 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:26:52 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:27:52 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:27:52 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:27:52 [INFO] [Detector] 89 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:27:53 [INFO] [Model] Training selesai dengan 89 sampel (contamination=0.05)
+2026-05-04 02:27:53 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:27:53 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:27:53 [INFO] [Detector] 88 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:27:54 [INFO] [Model] Training selesai dengan 88 sampel (contamination=0.05)
+2026-05-04 02:27:54 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:27:54 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:28:55 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:28:55 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:28:55 [INFO] [Detector] 92 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:28:55 [INFO] [Model] Training selesai dengan 92 sampel (contamination=0.05)
+2026-05-04 02:28:55 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:28:55 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:28:55 [INFO] [Detector] 91 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:28:56 [INFO] [Model] Training selesai dengan 91 sampel (contamination=0.05)
+2026-05-04 02:28:56 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:28:56 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:29:56 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:29:56 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:29:56 [INFO] [Detector] 93 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:29:57 [INFO] [Model] Training selesai dengan 93 sampel (contamination=0.05)
+2026-05-04 02:29:57 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:29:57 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:29:57 [INFO] [Detector] 93 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:29:58 [INFO] [Model] Training selesai dengan 93 sampel (contamination=0.05)
+2026-05-04 02:29:58 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:29:58 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:30:58 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:30:58 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:30:58 [INFO] [Detector] 94 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:30:59 [INFO] [Model] Training selesai dengan 94 sampel (contamination=0.05)
+2026-05-04 02:30:59 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:30:59 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:30:59 [INFO] [Detector] 94 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:30:59 [INFO] [Model] Training selesai dengan 94 sampel (contamination=0.05)
+2026-05-04 02:31:00 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:31:00 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:32:00 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:32:00 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:32:00 [INFO] [Detector] 95 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:32:00 [INFO] [Model] Training selesai dengan 95 sampel (contamination=0.05)
+2026-05-04 02:32:00 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:32:00 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:32:01 [INFO] [Detector] 95 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:32:01 [INFO] [Model] Training selesai dengan 95 sampel (contamination=0.05)
+2026-05-04 02:32:01 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:32:01 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:33:01 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:33:01 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:33:02 [INFO] [Detector] 96 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:33:02 [INFO] [Model] Training selesai dengan 96 sampel (contamination=0.05)
+2026-05-04 02:33:03 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:33:03 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:33:03 [INFO] [Detector] 96 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:33:03 [INFO] [Model] Training selesai dengan 96 sampel (contamination=0.05)
+2026-05-04 02:33:03 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:33:04 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:33:04 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:34:04 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:34:04 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:34:04 [INFO] [Detector] 98 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:34:05 [INFO] [Model] Training selesai dengan 98 sampel (contamination=0.05)
+2026-05-04 02:34:05 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:34:05 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:34:05 [INFO] [Detector] 98 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:34:06 [INFO] [Model] Training selesai dengan 98 sampel (contamination=0.05)
+2026-05-04 02:34:06 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:34:07 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:34:07 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:35:07 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:35:07 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:35:07 [INFO] [Detector] 100 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:35:07 [INFO] [Model] Training selesai dengan 100 sampel (contamination=0.05)
+2026-05-04 02:35:07 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:35:07 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:35:08 [INFO] [Detector] 100 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:35:08 [INFO] [Model] Training selesai dengan 100 sampel (contamination=0.05)
+2026-05-04 02:35:08 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:35:08 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:35:08 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:36:08 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:36:08 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:36:09 [INFO] [Detector] 102 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:36:09 [INFO] [Model] Training selesai dengan 102 sampel (contamination=0.05)
+2026-05-04 02:36:09 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:36:09 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:36:09 [INFO] [Detector] 102 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:36:10 [INFO] [Model] Training selesai dengan 102 sampel (contamination=0.05)
+2026-05-04 02:36:10 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:36:10 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:36:10 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:38:41 [INFO] ============================================================
+2026-05-04 02:38:41 [INFO]  IoT Anomaly Detector - Isolation Forest
+2026-05-04 02:38:41 [INFO]  Interval  : 60 detik
+2026-05-04 02:38:41 [INFO]  Lookback  : 60 menit
+2026-05-04 02:38:41 [INFO]  Contamin. : 5%
+2026-05-04 02:38:41 [INFO]  DB        : localhost:5432/iot_monitoring
+2026-05-04 02:38:41 [INFO]  Notify URL: http://localhost:3000/api/internal/notify-anomaly
+2026-05-04 02:38:41 [INFO] ============================================================
+2026-05-04 02:38:41 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:38:41 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:38:41 [INFO] [Detector] 107 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:38:42 [INFO] [Model] Training selesai dengan 107 sampel (contamination=0.05)
+2026-05-04 02:38:42 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:38:42 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:38:42 [INFO] [Detector] 107 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:38:42 [INFO] [Model] Training selesai dengan 107 sampel (contamination=0.05)
+2026-05-04 02:38:43 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:38:43 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:39:43 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:39:43 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:39:43 [INFO] [Detector] 110 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:39:43 [INFO] [Model] Training selesai dengan 110 sampel (contamination=0.05)
+2026-05-04 02:39:43 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-01
+2026-05-04 02:39:43 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:39:44 [INFO] [Detector] 110 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:39:44 [INFO] [Model] Training selesai dengan 110 sampel (contamination=0.05)
+2026-05-04 02:39:44 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:39:44 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:39:44 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:40:44 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:40:44 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:40:44 [INFO] [Detector] 112 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:40:45 [INFO] [Model] Training selesai dengan 112 sampel (contamination=0.05)
+2026-05-04 02:40:45 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:40:45 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:40:45 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:40:45 [INFO] [Detector] 112 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:40:46 [INFO] [Model] Training selesai dengan 112 sampel (contamination=0.05)
+2026-05-04 02:40:46 [INFO] [Detector] ✓ Tidak ada anomali pada device esp32-panel-02
+2026-05-04 02:40:46 [INFO] [Main] Tidur 60 detik...
+
+2026-05-04 02:41:46 [INFO] [Main] Memproses 2 device aktif: ['esp32-panel-01', 'esp32-panel-02']
+2026-05-04 02:41:46 [INFO] [Detector] Memproses device: esp32-panel-01
+2026-05-04 02:41:46 [INFO] [Detector] 113 baris data ditemukan untuk esp32-panel-01
+2026-05-04 02:41:47 [INFO] [Model] Training selesai dengan 113 sampel (contamination=0.05)
+2026-05-04 02:41:47 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-01!
+2026-05-04 02:41:47 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:41:47 [INFO] [Detector] Memproses device: esp32-panel-02
+2026-05-04 02:41:47 [INFO] [Detector] 112 baris data ditemukan untuk esp32-panel-02
+2026-05-04 02:41:47 [INFO] [Model] Training selesai dengan 112 sampel (contamination=0.05)
+2026-05-04 02:41:48 [WARNING] [Detector] ⚠️  1 anomali terdeteksi pada esp32-panel-02!
+2026-05-04 02:41:48 [ERROR] [Notify] Gagal: HTTP 401 - {"success":false,"error":"Token tidak ditemukan"}
+2026-05-04 02:41:48 [INFO] [Main] Tidur 60 detik...
+
